@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "SadashivPole",
+    "email": "sadashivpole1@gmail.com"
+  },
+  "records": {
+    "TXT": [
+      "vc-domain-verify=sentinelforge.is-a.dev,b118897a77c77941fecf",
+      "vc-domain-verify=www.sentinelforge.is-a.dev,8fa7bdb17399b537cc6f"
+    ]
+  }
+}
